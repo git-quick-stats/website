@@ -251,7 +251,7 @@ export default function App() {
                 <div className="space-y-3">
                   <div className="tech-label">CLI_Interface</div>
                   <img 
-                    src="https://github-production-user-asset-6210df.s3.amazonaws.com/6382002/576462635-ce6f6d84-0f95-4866-922b-d98c93c21c7a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20260410%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260410T091802Z&X-Amz-Expires=300&X-Amz-Signature=ceb0550bf67e6453b1bef04d1f8fa5009a4dbc9897e269dd49ed4ceb7c1a1e4e&X-Amz-SignedHeaders=host" 
+                    src="https://github.com/user-attachments/assets/b6bcbd9b-6060-4e6f-a335-46e8aa3da02b" 
                     alt="Terminal Interface"
                     className="w-full  object-cover grayscale hover:grayscale-0 transition-all duration-700 opacity-80 hover:opacity-100 shadow-2xl rounded-sm"
                     referrerPolicy="no-referrer"
