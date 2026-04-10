@@ -1,0 +1,5 @@
+{
+  "name": "Git Quick Stats",
+  "description": "A simple and efficient way to access various statistics in a git repository.",
+  "requestFramePermissions": []
+}
